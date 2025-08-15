@@ -64,6 +64,13 @@ document.addEventListener('keydown', function(e) {
 });
 
 
+document.getElemenById('leftbtn').addEventListener('click', () => { playerX -= 10;});
+
+document.getElemenById('rightbtn').addEventListener('click', () => { playerX += 10;});
+
+document.getElemenById('shootbtn').addEventListener('click', () => { x: playerX, y: playerY - 50;});
+});
+
 function updateBullets() {
   bullets.forEach(bullet => {
     bullet.y -= 5;
@@ -82,3 +89,4 @@ function gameLoop() {
 }
 
 gameLoop();
+
