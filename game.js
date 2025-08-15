@@ -8,7 +8,7 @@ ctx.strokeStyle = 'white';
 ctx.lineWidth = 2;
 
 let playerX = 400;
-let playerY = 300;
+let playerY = 500;
 let bullets =[];
 
 
@@ -64,11 +64,11 @@ document.addEventListener('keydown', function(e) {
 });
 
 
-document.getElemenById('leftbtn').addEventListener('click', () => { playerX -= 10;});
+document.getElementById('leftBtn').addEventListener('click', () => { playerX -= 10;});
 
-document.getElemenById('rightbtn').addEventListener('click', () => { playerX += 10;});
+document.getElementById('rightBtn').addEventListener('click', () => { playerX += 10;});
 
-document.getElemenById('shootbtn').addEventListener('click', () => { x: playerX, y: playerY - 50;});
+document.getElementById('shootBtn').addEventListener('click', () => { x: playerX, y: playerY - 50;});
 });
 
 function updateBullets() {
@@ -89,4 +89,5 @@ function gameLoop() {
 }
 
 gameLoop();
+
 
